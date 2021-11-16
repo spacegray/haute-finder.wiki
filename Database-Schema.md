@@ -1,1 +1,1 @@
-![alt text](https://drawsql.app/appacademy-9/diagrams/hautefinder)
+![alt text](https://github.com/spacegray/haute-finder/blob/wireframes/react-app/src/images/hauteFinder-db-schema-1.png)
