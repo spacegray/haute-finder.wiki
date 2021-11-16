@@ -1,1 +1,1 @@
-![Alt text](https://drawsql.app/appacademy-9/diagrams/hautefinder)
+![alt text](https://drawsql.app/appacademy-9/diagrams/hautefinder)
