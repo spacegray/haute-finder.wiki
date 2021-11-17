@@ -2,7 +2,7 @@
 
 Please use the right sidebar to navigate to all documentation contents. A summary of topics is listed below
 
-# Backend Routes
+# [Backend Routes](https://github.com/spacegray/haute-finder/wiki/Backend-Routes)
 API Routes
 
 * User
