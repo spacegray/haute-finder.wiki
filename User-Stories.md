@@ -17,7 +17,7 @@
 
 * As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
 
-***Create About Links on the Home Page***
+# ***Create About Links on the Home Page***
 
 ## **User Story**
 * As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
