@@ -53,6 +53,23 @@
 **POST / GET**
 * As a site user, I would like to be able to search the site for listings and brands based on name
 
+***Bonus Features: Optional***
+
+## ***Comments***
+
+**GET / READ**
+* As a user I would like to see a listings comments to understand more about the quality and fit of the item
+* As a brand or listing owner, I would like to see the comments people left about my item listing
+
+**CREATE / POST**
+* As a customer user, I would like to leave comments on item listings
+
+**Edit**
+* As a user I would like the ability to edit my comment
+
+**Delete**
+* As a user I would like to be able to delete my comment from a listing
+* As a listing owner or brand, I would like the ability to delete comments on my listings that are inappropriate or do not apply to my product
 
 # Required User Stories
 
