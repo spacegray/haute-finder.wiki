@@ -1,1 +1,1 @@
-![alt text](https://github.com/spacegray/haute-finder/blob/wireframes/react-app/src/images/hauteFinder-db-schema-1.png)
+![alt text](https://github.com/spacegray/haute-finder/blob/wireframes/react-app/src/images/HauteFinder-Wireframes/hauteFinder-db-schema-1.png)
