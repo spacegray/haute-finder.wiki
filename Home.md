@@ -13,14 +13,14 @@ API Routes
 * Shopping Cart
 * Create Listing
 
-# Database Schema
+# [Database Schema](https://github.com/spacegray/haute-finder/wiki/Database-Schema)
 * Users
 * Listings
 * Brands
 * Shopping Cart
 * Likes
 
-# Frontend Routes
+# [Frontend Routes](https://github.com/spacegray/haute-finder/wiki/Frontend-Routes)
 User-facing routes
 
 * /Landing page
@@ -40,7 +40,7 @@ Individual Listing
 Shopping Cart
 * /shopping-cart
 
-# MVP List
+# [MVP List](https://github.com/spacegray/haute-finder/wiki/MVP-Feature-List)
 **1. Item Listings CRUD**
 * Displays a feed of photos and descriptions of fashion items for sale
 * Users may add listings for sale
@@ -59,4 +59,5 @@ Shopping Cart
 **4.Search**
 * Users may search the site for desirable items based on the item title  
 
-# User Stories
+# [User Stories](https://github.com/spacegray/haute-finder/wiki/User-Stories)
+Please click this [link](https://github.com/spacegray/haute-finder/wiki/User-Stories) for all user stories
