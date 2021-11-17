@@ -6,7 +6,7 @@
 **GET / READ**
 * As a user, I would like to easily find and browse relevant listings
 * I would like to see a description of the item listed and a photo
-* I would like to see a good variety of listings showing items for sale
+* I would like to see a good variety of listings, which show items for sale
 
 **Create / POST**
 * As a user, I would like to create my own listing
@@ -105,7 +105,7 @@
 ## ***Login Functionality***
 
 **User Story**
-* As a User, I want to login with my previously created account so I can use the website. 
+* As a User, I want to log in with my previously created account so I can use the website. 
 
 ## ***Error handling Complete***
 
