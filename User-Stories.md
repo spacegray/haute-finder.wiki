@@ -23,13 +23,13 @@
 **User Story**
 
 **GET /READ**
-* As a customer user, I would like to easily view my shopping cart. I want to see a link to the cart on every page while logging in
+* As a customer user, I would like to easily view my shopping bag. I want to see a link to the bag on every page while logging in
 
 **CREATE / POST**
-* As a customer user, I want the ability to add items to my cart
+* As a customer user, I want the ability to add items to my shopping bag
 
 **EDIT**
-* As a customer user, I would like to edit items in my cart as needed (quantity)
+* As a customer user, I would like to edit items in my cart as needed, and change the name of my shopping bag 
 
 **DELETE**
 * As a customer user, I want the ability to delete my shopping cart
