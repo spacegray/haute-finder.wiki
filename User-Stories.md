@@ -32,7 +32,7 @@
 * As a customer user, I would like to edit items in my cart as needed, and change the name of my shopping bag 
 
 **DELETE**
-* As a customer user, I want the ability to delete my shopping cart
+* As a customer user, I want the ability to delete my shopping bag
 
 ## ***Likes***
 **User Story**
