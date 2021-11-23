@@ -7,17 +7,15 @@ API Routes
 
 * User
 * Listings Feed
-* Likes
-* Brands
-* Shops
-* Shopping Cart
+* Orders
 * Create Listing
+
 
 # [Database Schema](https://github.com/spacegray/haute-finder/wiki/Database-Schema)
 * Users
 * Listings
-* Brands
-* Shopping Cart
+* orders
+* order_bag
 * Likes
 
 # [Frontend Routes](https://github.com/spacegray/haute-finder/wiki/Frontend-Routes)
@@ -35,10 +33,9 @@ Listings feed
 * /feed
 
 Individual Listing
-* /listing
+* /listing/:id
 
-Shopping Cart
-* /shopping-cart
+Shopping Bag
 
 # [MVP List](https://github.com/spacegray/haute-finder/wiki/MVP-Feature-List)
 **1. Item Listings CRUD**
@@ -47,11 +44,11 @@ Shopping Cart
 * Users are able to update their listings
 * Users may delete their listings
 
-**2. Shopping Cart CRUD**
-* Users can view items added to their shopping cart
-* Users may add items to their shopping cart 
-* Users may edit items in their cart
-* Users may delete items from their cart
+**2. Shopping Bag CRUD**
+* Users can view items added to their shopping bag
+* Users may add items to their shopping bag 
+* Users may edit the name of their shopping bag
+* Users may delete items from their bag
 
 **3. Likes**
 * Users may like items they want to save for later
