@@ -19,7 +19,7 @@
 **Delete**
 * As a listing contributor, I want to be able to delete my listing
 
-## ***Shopping Cart***
+## ***Shopping Bag***
 **User Story**
 
 **GET /READ**
